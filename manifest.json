@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "remi.power-loading",
+  "name": "Power Loading",
+  "version": "1.0.0",
+  "author": "remi.gg",
+  "description": "Battery widget with a loading-style charging animation — the icon climbs from your real level to full, no bolt glyphs",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Power Loading",
+    "description": "Battery, power profile, and system stats with an animated charging icon",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
