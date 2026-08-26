@@ -3,7 +3,7 @@
   "id": "remi.juicebar",
   "name": "Juicebar",
   "version": "1.0.0",
-  "author": "remi.gg",
+  "author": "remigius-labs",
   "description": "Battery widget with a loading-style charging animation — the icon climbs from your real level to full, no bolt glyphs",
   "kinds": [
     "bar-widget"

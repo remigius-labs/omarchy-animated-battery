@@ -43,4 +43,4 @@ omarchy-shell remi.juicebar togglePercentage  # show/hide % in the bar
 
 ## Credits
 
-Derived from Omarchy's built-in `omarchy.power` plugin (MIT). Animation, phrases, and progress-bar behavior by [remi.gg](https://remi.gg).
+Derived from Omarchy's built-in `omarchy.power` plugin (MIT).
