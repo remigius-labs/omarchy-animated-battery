@@ -1,8 +1,8 @@
-# Power Loading
+# Juicebar
 
 Battery widget for the [Omarchy](https://omarchy.org) shell with a **loading-style charging animation**.
 
-![Power Loading preview](preview.gif)
+![Juicebar preview](preview.gif)
 
 While charging, the bar icon holds at your real battery level for a beat, then climbs through 25 / 50 / 75 / 100 and wraps — like a loading spinner made of battery glyphs. No bolt icons. When full, you get a steady full-battery + bolt mark.
 
@@ -18,7 +18,7 @@ Extras over stock:
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/remigius-labs/omarchy-power-loading.git --enable
+omarchy plugin add https://github.com/remigius-labs/omarchy-juicebar.git --enable
 ```
 
 Pick a bar section when prompted (right is where the stock power widget lives). Disable the built-in one so you don't have two batteries:
@@ -30,15 +30,15 @@ omarchy plugin disable omarchy.power
 ## Remove
 
 ```bash
-omarchy plugin remove remi.power-loading
+omarchy plugin remove remi.juicebar
 omarchy plugin enable omarchy.power
 ```
 
 ## IPC
 
 ```bash
-omarchy-shell remi.power-loading toggle            # open/close the panel
-omarchy-shell remi.power-loading togglePercentage  # show/hide % in the bar
+omarchy-shell remi.juicebar toggle            # open/close the panel
+omarchy-shell remi.juicebar togglePercentage  # show/hide % in the bar
 ```
 
 ## Credits
