@@ -2,6 +2,8 @@
 
 Battery widget for the [Omarchy](https://omarchy.org) shell with a **loading-style charging animation**.
 
+![Power Loading preview](preview.gif)
+
 While charging, the bar icon holds at your real battery level for a beat, then climbs through 25 / 50 / 75 / 100 and wraps — like a loading spinner made of battery glyphs. No bolt icons. When full, you get a steady full-battery + bolt mark.
 
 Everything else the stock power widget does is still here: click for the panel (battery stats, charge cycles, power profile picker), right-click to toggle the percentage readout in the bar.
