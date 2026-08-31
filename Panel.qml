@@ -55,9 +55,12 @@ Panel {
   // key the animation off AC presence instead, which is stable.
   readonly property bool chargingAnim: root.batteryPresent && !UPower.onBattery && !root.batteryFull
   // Climb in quarter jumps: hold 2 ticks at the real level, then whichever of
-  // 25/50/75/100 lie above it.
+  // 25/50/75/100 lie above it. At the empty tick there's no level worth
+  // holding on — start climbing right away.
   readonly property var chargeSeq: {
-    var seq = [batteryLevelIndex, batteryLevelIndex]
+    var seq = batteryLevelIndex === 0
+      ? [batteryLevelIndex]
+      : [batteryLevelIndex, batteryLevelIndex]
     var quarters = [2, 5, 7, 9]
     for (var i = 0; i < quarters.length; i++)
       if (quarters[i] > batteryLevelIndex) seq.push(quarters[i])
