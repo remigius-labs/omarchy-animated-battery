@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "remi.juicebar",
-  "name": "Juicebar",
+  "name": "Animated Battery",
   "version": "1.0.0",
   "author": "remigius-labs",
   "description": "Battery widget with a loading-style charging animation — the icon climbs from your real level to full, no bolt glyphs",
@@ -12,7 +12,7 @@
     "barWidget": "Panel.qml"
   },
   "barWidget": {
-    "displayName": "Juicebar",
+    "displayName": "Animated Battery",
     "description": "Battery, power profile, and system stats with an animated charging icon",
     "category": "System",
     "defaultSection": "right",

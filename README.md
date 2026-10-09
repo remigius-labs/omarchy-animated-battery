@@ -1,8 +1,8 @@
-# Juicebar
+# Animated Battery
 
 Battery widget for the [Omarchy](https://omarchy.org) shell with a **loading-style charging animation**.
 
-![Juicebar preview](preview.gif)
+![Animated Battery preview](preview.gif)
 
 While charging, the bar icon holds at your real battery level for a beat, then climbs through 25 / 50 / 75 / 100 and wraps — like a loading spinner made of battery glyphs. No bolt icons. When full, you get a steady full-battery + bolt mark.
 
@@ -18,7 +18,7 @@ Extras over stock:
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/remigius-labs/omarchy-juicebar.git --enable
+omarchy plugin add https://github.com/remigius-labs/omarchy-animated-battery.git --enable
 ```
 
 Pick a bar section when prompted (right is where the stock power widget lives). Disable the built-in one so you don't have two batteries:
