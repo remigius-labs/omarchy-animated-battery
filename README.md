@@ -2,7 +2,7 @@
 
 Battery widget for the [Omarchy](https://omarchy.org) shell with a **loading-style charging animation**.
 
-![Animated Battery preview](preview.gif)
+![Animated Battery](preview.png)
 
 While charging, the bar icon holds at your real battery level for a beat, then climbs through 25 / 50 / 75 / 100 and wraps — like a loading spinner made of battery glyphs. No bolt icons. When full, you get a steady full-battery + bolt mark.
 
@@ -40,6 +40,10 @@ omarchy plugin enable omarchy.power
 omarchy-shell remi.juicebar toggle            # open/close the panel
 omarchy-shell remi.juicebar togglePercentage  # show/hide % in the bar
 ```
+
+## Preview
+
+![Animated Battery in the bar](preview.gif)
 
 ## Credits
 
